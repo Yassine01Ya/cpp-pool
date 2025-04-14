@@ -9,6 +9,11 @@ int main()
     {
         std::cout << "ENTER A COMMAND: ";
         std::getline(std::cin, input);
+        if (std::cin.eof())
+        {
+            std::cin.clear();
+            clearerr(stdin);
+        }
         if (input == "ADD")
             _phonelist.ADD();
         else if (input == "SEARCH")
