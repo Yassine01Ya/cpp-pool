@@ -1,16 +1,10 @@
 #include "HumanB.hpp"
 
-HumanB::HumanB(std::string name)
-{
-    this->name = name;
-    weapon = NULL;
-    if (weapon != NULL)
-        std::cout << name << " Took a " << weapon->getType() << std::endl;
+HumanB::HumanB(const std::string &name): name(name), weapon(NULL) {}
 
-}
-
-HumanB::~HumanB()
+HumanB::~HumanB() 
 {
+    std::cout << name << " is dead." << std::endl;
 }
 
 void HumanB::setWeapon(Weapon &weapon)

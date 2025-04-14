@@ -9,7 +9,7 @@ private:
     Weapon* weapon;
 
 public:
-    HumanB(std::string name);
+    HumanB(const std::string &name);
     ~HumanB();
     void    setWeapon(Weapon &weapon);
     void    attack() const;

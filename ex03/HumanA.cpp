@@ -1,12 +1,13 @@
 #include "HumanA.hpp"
 
-HumanA::HumanA(std::string name, Weapon &weapon) : name(name), weapon(weapon)
+HumanA::HumanA(const std::string& name, Weapon &weapon) : name(name), weapon(weapon)
 {
-        std::cout << name << " Took a " << weapon.getType() << std::endl;
+    std::cout << name << " Took a " << weapon.getType() << std::endl;
 }
 
 HumanA::~HumanA()
 {
+    std::cout << name << " is dead." << std::endl;
 }
 
 void HumanA::setWeapon(Weapon &weapon)
