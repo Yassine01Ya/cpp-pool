@@ -1,9 +1,9 @@
 #include "Brain.hpp"
 
-Brain::Brain(std::string idea)
+Brain::Brain(const std::string &idea)
 {
     for (unsigned int i = 0; i < sizeof(ideas) / sizeof(std::string); i++)
-        ideas = "Brain thinking about" + idea;
+        ideas[i] = "Brain thinking about" + idea;
     std::cout << "Constructer for Brain Called" << std::endl;
 }
 
@@ -11,6 +11,7 @@ Brain::Brain(const Brain &brain)
 {
     for (unsigned int i = 0; i < sizeof(ideas) / sizeof(std::string); i++)
         ideas[i] = brain.ideas[i];
+    std::cout << "Copy Constructer for Brain Called" << std::endl;
 }
 
 Brain &Brain::operator=(const Brain &brain)
@@ -20,7 +21,6 @@ Brain &Brain::operator=(const Brain &brain)
     for (unsigned int i = 0; i < sizeof(ideas) / sizeof(std::string); i++)
         ideas[i] = brain.ideas[i];
     return *this;
-    std::cout << "Copy assignment for Brain Called" << std::endl;
 }
 
 Brain::~Brain()

@@ -3,14 +3,15 @@
 Dog::Dog()
 {
     type = "Dog";
-    brain = new Brain("Random dog idea..");
-
+    brain = new Brain("Dog idea ");
     std::cout << "Constructer for " << getType() << " Called" << std::endl;
 }
 
 Dog::Dog(const Dog &dog) : Animal(dog)
 {
     brain = new Brain(*dog.brain);
+    std::cout << "Copy Constructer for Dog Called" << std::endl;
+
 }
 
 Dog &Dog::operator=(const Dog &dog)

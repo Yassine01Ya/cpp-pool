@@ -6,29 +6,19 @@
 
 int main()
 {
-    std::cout << "\n========== Polymorphisme test: ======================\n";
-    const Animal *meta = new Animal();
-    const Animal *j = new Dog();
-    const Animal *i = new Cat();
-    std::cout << j->getType() << " " << std::endl;
-    std::cout << i->getType() << " " << std::endl;
-    i->makeSound(); // will output the cat sound!
-    j->makeSound();
-    meta->makeSound();
-    /*{
-        Animal *animals[3] = {new Animal(), new Cat(), new Dog()};
-        for (size_t i = 0; i < 3; i++)
-            std::cout << animals[i]->getType() << ": ", animals[i]->makeSound();
-        for (size_t i = 0; i < 3; i++)
-            delete animals[i];
-    }*/
-    std::cout << "\n========== Wrong Implementation test: ======================\n";
+    std::cout << "simple heap allocation test:\n";
     {
-        const WrongAnimal *animals[2] = {new WrongAnimal(), new WrongCat()};
-        for (size_t i = 0; i < 2; i++)
-            std::cout << animals[i]->getType() << ": ", animals[i]->makeSound();
-        for (size_t i = 0; i < 2; i++)
-            delete animals[i];
+        Animal *array[100];
+
+        size_t i = 0;
+        for (; i < 50; i++)
+            array[i] = new Dog();
+        for (; i < 100; i++)
+            array[i] = new Cat();
+
+        for (i = 0; i < 100; i++)
+            delete array[i];
     }
+
     return 0;
 }

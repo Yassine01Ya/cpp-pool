@@ -3,11 +3,11 @@
 
 class Brain
 {
-protected:
-    std::string ideas;
+private:
+    std::string ideas[100];
 
 public:
-    Brain(std::string idea);
+    Brain(const std::string &idea);
     Brain(const Brain& brain);
     Brain& operator=(const Brain& brain);
     ~Brain();
