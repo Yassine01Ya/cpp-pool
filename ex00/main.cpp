@@ -1,4 +1,4 @@
-#include "whatever.cpp"
+#include "whatever.hpp"
 #include <iostream>
 #include <string>
 

@@ -1,4 +1,4 @@
-SOURCE =  main.cpp whatever.cpp
+SOURCE =  main.cpp 
 
 OBJECT = $(SOURCE:.cpp=.o)
 

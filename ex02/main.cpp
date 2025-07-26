@@ -1,5 +1,4 @@
 #include "Array.hpp"
-#include "Array.cpp"
 #include <iostream>
 #include <string>
 int main()
@@ -22,14 +21,13 @@ int main()
             std::cout << "copy[" << i << "] = " << copy[i] << std::endl;
         copy[0] = 999;
         std::cout << "After modify Copy[0]. \nArrayOfInt[0] = " << ArrayOfInt[0] << std::endl;
-        // std::cout << "After modify Copy ArrayOfInt. \nArrayOfInt[0] = " << copy[0] << std::endl;
 
         Array<int> secondCopy;
         secondCopy = ArrayOfInt;
         std::cout << "secondCopy array size: " << secondCopy.size() << std::endl;
-        secondCopy[1] = 6; 
+        secondCopy[1] = 6;
         std::cout << "After modify secondCopy[1], ArrayOfInt[1] = " << ArrayOfInt[1] << std::endl;
-        std::cout << "Testing out-of-bounds access..." << std::endl;
+        std::cout << "Testing out-of-bounds" << std::endl;
         std::cout << ArrayOfInt[ArrayOfInt.size()] << std::endl;
     }
     catch (const std::exception &e)

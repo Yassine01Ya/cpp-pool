@@ -1,17 +1,16 @@
-#include "iter.cpp"
+#include "iter.hpp"
 #include <iostream>
 #include <string>
 #include <cstring>
-
 template <class T>
 void printArray(T &c)
 {
-    std::cout << c << " ";
+    std::cout << "[" << c << "] ";
 }
 
 void Double(int &i)
 {
-    i*= 2;
+    i *= 2;
 }
 
 int main()
@@ -23,5 +22,4 @@ int main()
     std::cout << "\nAfter: \n";
     iter(array, 5, printArray);
     std::cout << "\n";
-
 }

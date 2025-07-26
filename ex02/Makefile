@@ -1,11 +1,11 @@
-SOURCE =  main.cpp Array.cpp
+SOURCE =  main.cpp Array.tpp
 
-OBJECT = $(SOURCE:.cpp=.o)
+OBJECT =main.o 
 
 
 CXX = c++
 
-NAME = convert
+NAME = Array
 
 CFLAGS =-Wall -Werror -Wextra -std=c++98
 

@@ -1,11 +1,11 @@
-SOURCE =  main.cpp iter.cpp
+SOURCE =  main.cpp 
 
 OBJECT = $(SOURCE:.cpp=.o)
 
 
 CXX = c++
 
-NAME = convert
+NAME = iter
 
 CFLAGS =-Wall -Werror -Wextra -std=c++98
 
